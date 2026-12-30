@@ -12,8 +12,10 @@ import (
 	"os"
 	"os/exec"
 	"regexp"
+	"runtime"
 	"strings"
 	"sync"
+	"syscall"
 	"time"
 
 	"github.com/miekg/dns"
@@ -182,9 +184,36 @@ func main() {
 		os.Exit(2)
 	}
 	p := proxy{r, new(resolver).current}
-	for _, network := range []string{"udp", "tcp"} {
-		s := &dns.Server{Addr: fmt.Sprintf("127.0.0.1:%d", *port), Net: network, Handler: p, UDPSize: 4096}
-		go func() { log.Fatal(s.ListenAndServe()) }()
+	addr := fmt.Sprintf("127.0.0.1:%d", *port)
+	tcp, err := net.Listen("tcp4", addr)
+	if err != nil {
+		log.Fatal(err)
 	}
-	select {}
+	udp, err := net.ListenPacket("udp4", addr)
+	if err != nil {
+		log.Fatal(err)
+	}
+	// macOS reserves port 53. Drop process credentials before serving either socket.
+	if os.Geteuid() == 0 {
+		if runtime.GOOS != "darwin" {
+			log.Fatal("root startup requires macOS")
+		}
+		const nobody = 4294967294
+		if err := syscall.Setgroups([]int{nobody}); err != nil {
+			log.Fatal(err)
+		}
+		if err := syscall.Setgid(nobody); err != nil {
+			log.Fatal(err)
+		}
+		if err := syscall.Setuid(nobody); err != nil {
+			log.Fatal(err)
+		}
+		if os.Geteuid() == 0 || os.Getuid() == 0 {
+			log.Fatal("failed to drop privileges")
+		}
+	}
+	stream := dns.Server{Listener: tcp, Handler: p}
+	packet := dns.Server{PacketConn: udp, Handler: p, UDPSize: 4096}
+	go func() { log.Fatal(stream.ActivateAndServe()) }()
+	log.Fatal(packet.ActivateAndServe())
 }

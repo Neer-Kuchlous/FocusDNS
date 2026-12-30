@@ -3,7 +3,6 @@
 <plist version="1.0"><dict>
   <key>Label</key><string>local.focusdns</string>
   <key>ProgramArguments</key><array><string>/Library/Application Support/FocusDNS/focusdns</string></array>
-  <key>UserName</key><string>nobody</string>
   <key>RunAtLoad</key><true/>
   <key>KeepAlive</key><true/>
   <key>ThrottleInterval</key><integer>3</integer>
