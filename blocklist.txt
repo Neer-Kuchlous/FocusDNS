@@ -1,4 +1,5 @@
 # Domains and their subdomains
+9anime.or.at
 ani.nz
 ani.pm
 ani.vg
@@ -13,6 +14,7 @@ atsu.moe
 beeg.com
 chikari.moe
 enma.lol
+instagr.am
 jjba.lol
 jjba.site
 kaa.al
@@ -34,6 +36,7 @@ yomi.to
 
 # Site names across public suffixes
 2dhive.*
+9anime.*
 9animstv.*
 allmanga.*
 anichan.*
@@ -141,6 +144,7 @@ hqporner.*
 hstream.*
 igotaku.*
 inkserial.*
+instagram.*
 itasha.*
 jnovels.*
 jpmtl.*
