@@ -107,6 +107,7 @@ flamecomics.*
 flamescans.*
 freemanhwa.*
 freewebnovel.*
+frostreads.*
 gotaku.*
 hanime.*
 hanime1.*
@@ -154,7 +155,10 @@ kototv.*
 kuroiru.*
 kuroko.*
 kyren.*
+lightnovelbastion.*
 lightnovelheaven.*
+lightnovelpub.*
+lightnovelworld.*
 lilymanga.*
 livejasmin.*
 lmanime.*
@@ -193,16 +197,21 @@ nekowatch.*
 nelomanga.*
 nhentai.*
 novelarchive.*
+novelbin.*
 novelbuddy.*
 novelcool.*
+novelfire.*
 novelfull.*
 novelgo.*
 novelphoenix.*
+novelpia.*
 novelraven.*
+novelupdates.*
 novelyra.*
 novgo.*
 oceanofepub.*
 onisaga.*
+opennovel.*
 pahenime.*
 pornhub.*
 pornpics.*
@@ -210,6 +219,7 @@ porntrex.*
 projectjust.*
 ranobes.*
 readnovelfull.*
+readwebnovels.*
 reanime.*
 reaperscans.*
 redtube.*
@@ -231,6 +241,7 @@ tokyoinsider.*
 toongod.*
 toonily.*
 toonkotsu.*
+travistranslations.*
 tsukuyomi.*
 tsumino.*
 tube8.*
@@ -239,6 +250,7 @@ watchanimez.*
 webnovel.*
 weebcentral.*
 weebtube.*
+wetriedtls.*
 wotaku.*
 wtr-lab.*
 wuxia.*
