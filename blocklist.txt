@@ -143,6 +143,7 @@ igotaku.*
 inkserial.*
 itasha.*
 jnovels.*
+jpmtl.*
 justanime.*
 justindex.*
 justlightnovels.*
@@ -190,12 +191,22 @@ mgread.*
 miruro.*
 mkissa.*
 mp4directs.*
+mtl-novel.*
+mtlarchive.*
+mtled-novels.*
+mtlfiction.*
+mtlnation.*
+mtlnovel.*
+mtlnovels.*
+mtlreader.*
+mtlsquad.*
 muchohentai.*
 myanimelist.*
 natomanga.*
 nekowatch.*
 nelomanga.*
 nhentai.*
+noblemtl.*
 novelarchive.*
 novelbin.*
 novelbuddy.*
@@ -203,6 +214,7 @@ novelcool.*
 novelfire.*
 novelfull.*
 novelgo.*
+novelmtl.*
 novelphoenix.*
 novelpia.*
 novelraven.*
@@ -219,6 +231,7 @@ porntrex.*
 projectjust.*
 ranobes.*
 readnovelfull.*
+readnovelmtl.*
 readwebnovels.*
 reanime.*
 reaperscans.*
@@ -233,6 +246,7 @@ scribblehub.*
 seadex.*
 seanime.*
 shonen.*
+sonicmtl.*
 spankbang.*
 stripchat.*
 tatakai.*
@@ -262,6 +276,7 @@ xanime.*
 xhamster.*
 xhamsterlive.*
 xvideos.*
+yannimtl.*
 yenime.*
 youporn.*
 youtu.*
